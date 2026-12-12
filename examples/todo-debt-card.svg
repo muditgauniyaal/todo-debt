@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330">
+<style>.title{font:700 30px system-ui,sans-serif;fill:#fff}
+.label{font:15px system-ui,sans-serif;fill:#aaa}
+.score{font:700 64px system-ui,sans-serif;fill:#fff}
+.foot{font:13px system-ui,sans-serif;fill:#888}</style>
+<rect width="640" height="330" rx="16" fill="#141414"/>
+<text x="32" y="56" class="title">💸 Todo Debt</text>
+<text x="32" y="92" class="label">5 TODO/FIXME/HACK markers, with interest</text>
+<text x="32" y="196" class="score">$211</text>
+<text x="32" y="232" class="label">owed to your future self</text>
+<text x="32" y="306" class="foot">You have fossils. Archaeologists have been notified.</text>
+</svg>
